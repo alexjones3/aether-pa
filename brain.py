@@ -9,7 +9,7 @@ from anthropic import AsyncAnthropic
 
 from database import DATA_DIR, Database
 
-MODEL = "claude-sonnet-5-5"
+MODEL = "claude-sonnet-5-6"
 # US dollars per million tokens for MODEL. Checked 21 December 2026 at
 # https://platform.claude.com/docs/en/about-claude/pricing
 PRICE_INPUT, PRICE_CACHE_WRITE, PRICE_CACHE_READ, PRICE_OUTPUT = 2.00, 4.00, 0.10, 10.00
